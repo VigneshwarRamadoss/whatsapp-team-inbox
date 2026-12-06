@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>WhatsApp Team Inbox — The Dot</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-group">
+      <img src="logo.png" alt="The Dot" class="brand-logo" onerror="this.style.display='none'">
+      <div class="brand-text">
+        <div class="brand-eyebrow">The Dot</div>
+        <h1>WhatsApp Team Inbox</h1>
+      </div>
+      <span class="pill pill-accent">Business number +91 90000 00000</span>
+    </div>
+
+    <div class="header-controls">
+      <span class="pill pill-neutral" id="clk">Day clock 9:00 AM</span>
+      <button type="button" class="btn" id="afterHoursBtn" aria-pressed="false">Hours: Open</button>
+      <button type="button" class="btn btn-subtle" id="resetBtn">Reset demo</button>
+    </div>
+
+    <p class="demo-note">Simulated demo. Nothing is sent to WhatsApp.</p>
+  </header>
+
+  <section class="stats" id="stats" aria-label="Live summary"></section>
+
+  <main class="workspace">
+    <div class="col">
+      <section class="card">
+        <div class="card-head">
+          <h2>Staff by team</h2>
+          <span class="hint">Tap a name to go online or offline</span>
+        </div>
+        <div id="staff"></div>
+
+        <h3>Staff leaves the company</h3>
+        <div class="row row-tight">
+          <select id="leaver" aria-label="Staff who leaves"></select>
+          <button type="button" class="btn" id="leave">Staff left</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>What the customer's phone shows</h2>
+        <div class="row row-top">
+          <button type="button" class="btn" id="bef">Before: staff numbers</button>
+          <button type="button" class="btn btn-primary" id="aft">After: one number</button>
+        </div>
+        <div class="phone" id="phone"></div>
+      </section>
+    </div>
+
+    <div class="col">
+      <section class="card">
+        <div class="card-head">
+          <h2>Shared inbox</h2>
+        </div>
+        <div class="inbox-tools">
+          <label class="field-inline">
+            <span class="hint">View as</span>
+            <select id="view"></select>
+          </label>
+          <input type="search" id="search" class="search-input" placeholder="Search customer, team, or message..." aria-label="Search shared inbox">
+        </div>
+        <div class="inbox" id="list"></div>
+      </section>
+
+      <section class="card">
+        <h2>Act as customers</h2>
+        <select id="cust" class="full-select" aria-label="Customer"></select>
+        <div class="row">
+          <input id="ctext" placeholder="Type a customer message" aria-label="Customer message">
+          <button type="button" class="btn btn-primary" id="csend">Send</button>
+        </div>
+        <div class="row quick-row">
+          <button type="button" class="btn btn-sm" data-q="Hi">Hi</button>
+          <button type="button" class="btn btn-sm" data-q="1">1 Sales</button>
+          <button type="button" class="btn btn-sm" data-q="2">2 Purchase</button>
+          <button type="button" class="btn btn-sm" data-q="3">3 Accounts</button>
+          <button type="button" class="btn btn-sm" data-q="4">4 Service</button>
+          <button type="button" class="btn btn-sm" data-q="5">5 Support</button>
+          <button type="button" class="btn btn-sm" data-q="6">6 Office</button>
+        </div>
+        <div class="row">
+          <button type="button" class="btn" id="burst">Send 4 new customers at once</button>
+        </div>
+      </section>
+    </div>
+
+    <div class="col col3">
+      <section class="card">
+        <h2 id="ctitle">Conversation</h2>
+        <div class="msgs" id="msgs" aria-live="polite"></div>
+        <div class="row">
+          <input id="rtext" placeholder="Reply from the shared number" aria-label="Staff reply">
+          <button type="button" class="btn btn-primary" id="rsend">Reply</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Every chat saved: who, when, what</h2>
+        <div class="table-wrap">
+          <table id="hist"></table>
+        </div>
+        <h3>Activity</h3>
+        <ul class="log" id="log"></ul>
+      </section>
+    </div>
+  </main>
+
+  <div class="wide">
+    <section class="card">
+      <h2>All 25 staff today</h2>
+      <div class="table-wrap">
+        <table id="roster"></table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Customers today</h2>
+      <div class="table-wrap">
+        <table id="custs"></table>
+      </div>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <span>Designed and built by <strong>The Dot</strong></span>
+    <span class="footer-sep" aria-hidden="true">·</span>
+    <span>Simulated demo. Nothing is sent to WhatsApp.</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
