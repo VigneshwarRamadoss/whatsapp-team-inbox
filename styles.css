@@ -65,10 +65,12 @@ body {
 }
 
 .brand-logo {
-  width: 32px;
-  height: 32px;
+  width: 34px;
+  height: 34px;
   object-fit: contain;
-  border-radius: 6px;
+  background: #FFFFFF;
+  padding: 3px;
+  border-radius: 8px;
   flex-shrink: 0;
 }
 
@@ -694,6 +696,23 @@ th {
 
 .site-footer strong {
   color: var(--ink);
+}
+
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.footer-logo {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  background: #FFFFFF;
+  padding: 2px;
+  border-radius: 4px;
+  border: 1px solid var(--line);
+  flex-shrink: 0;
 }
 
 /* Responsive */
